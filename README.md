@@ -39,11 +39,15 @@ This project satisfies the following user stories:
 Books are stored as an array of objects:
 
 ```js
-{
-  title: "Invisible Man",
-  authorName: "Ralph Ellison",
-  releaseYear: 1952
-}
+[
+
+    {
+      title: "Invisible Man",
+      authorName: "Ralph Ellison",
+      releaseYear: 1952
+    },
+    ...
+]
 ```
 ## 🧠 Core Functions
 ### 📌 `sortByYear(aBook, bBook)`
